@@ -1,0 +1,16 @@
+{
+  "models": [
+    {
+      "name": "IWFM Sample Model",
+      "iwfm_version": "2026.0.1848",
+      "release_tag": "sample-2026.0.1848",
+      "asset": "IWFM-2026.0.1848_SampleModel.zip",
+      "sha256": "e29439f3282c32b57477a41de3da5b471969280d07c6f3a87a4468cf993afca7",
+      "size_bytes": 21232989,
+      "root_in_archive": "IWFM/IWFM-2026.0.1848/SampleModel/",
+      "includes_executables": "SampleModel/Bin (official Windows x64)",
+      "source": "California Department of Water Resources, IWFM 2026.0.1848 release (IWFM-2026.0.1848_SampleModel.zip), unmodified",
+      "license": "GPL-2.0"
+    }
+  ]
+}
